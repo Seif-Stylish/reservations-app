@@ -1,0 +1,24 @@
+.reservation_form {
+    border: 2px solid #007bff;
+    border-radius: 7px;
+}
+
+.reservation_link {
+    text-decoration: none;
+    color: #212529
+}
+
+.reservation_link:hover {
+    text-decoration: none;
+    color: #212529;
+}
+
+#table-body tr > td {
+    white-space: nowrap !important;
+    word-break: normal !important;
+    -webkit-hyphens: none !important;
+    hyphens: none !important;
+    overflow: visible !important;
+    display: table-cell !important; /* for TD; inline-block for span handled inline */
+}
+
